@@ -1,11 +1,12 @@
-Entanglement Spectrum and Arithmetic Tensor Geometry: A Structural Conjecture on the Riemann Zeta Zeros
+Entanglement Spectrum and Arithmetic Tensor Geometry
+A Structural Conjecture on the Riemann Zeta Zeros
 
 A Proposed Quantum-Informational Framework for the Critical Line of the Riemann Zeta Function
 
 Author: wbdvgh01@gmail.com
 Date: December 22, 2026
-
-ENGLISH VERSION
+Document type: Research conjecture
+PART I — ENGLISH VERSION
 Abstract
 
 This paper proposes a structural correspondence between the non-trivial zeros of the Riemann zeta function and the entanglement spectrum of a bipartite quantum system constructed using arithmetic tensor geometry.
@@ -206,7 +207,7 @@ Additional interactions or a nontrivial bipartition would be required to generat
 
 2.4. Tensor Complexity and the Critical Line
 
-The central structural hypothesis concerns the relationship between the complex parameter s and the tensor complexity of the corresponding arithmetic state.
+The central structural hypothesis concerns the relationship between the complex parameter s and the tensor complexity of the corresponding arithmetic quantum state.
 
 We propose investigating whether a suitable tensor representation possesses a complexity measure
 
@@ -292,23 +293,21 @@ The most important unresolved question is whether finite tensor complexity can i
 
 A positive answer would establish a potentially significant connection between quantum information theory and analytic number theory.
 
-REFERENCES
+References
 Riemann, B. (1859). Über die Anzahl der Primzahlen unter einer gegebenen Größe. Monatsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin.
 Swingle, B. (2012). Entanglement renormalization and holography. Physical Review D, 86, 065007.
 Chidambaram, S., and Sutherland, A. V. (2024). MIT 18.786 Number Theory II, Lecture Notes 13. Massachusetts Institute of Technology.
 AIMS. The Riemann Hypothesis: A Workshop and Research Overview. American Institute of Mathematics.
 Connes, A. (1999). Trace formula in noncommutative geometry and the zeros of the Riemann zeta function. Selecta Mathematica, 5, 29–106.
-
-Research status: The arithmetic quantum entanglement framework presented here is a proposed theoretical construction. It should not be interpreted as a proof of the Riemann Hypothesis.
-
-MAGYAR NYELVŰ VÁLTOZAT
-Összefonódási spektrum és aritmetikai tenzorgeometria: Strukturális sejtés a Riemann-féle zétafüggvény nullhelyeiről
+PART II — MAGYAR NYELVŰ VÁLTOZAT
+Összefonódási spektrum és aritmetikai tenzorgeometria
+Strukturális sejtés a Riemann-féle zétafüggvény nullhelyeiről
 
 Javasolt kvantuminformációs keretrendszer a Riemann-féle zétafüggvény kritikus egyenesének vizsgálatához
 
 Szerző: wbdvgh01@gmail.com
 Dátum: 2026. december 22.
-
+Dokumentumtípus: Matematikai kutatási sejtés
 Absztrakt
 
 Jelen tanulmány strukturális kapcsolat lehetőségét vizsgálja a Riemann-féle zétafüggvény nem triviális nullhelyei és egy aritmetikai tenzorgeometriával felépített bipartit kvantumrendszer összefonódási spektruma között.
@@ -565,7 +564,7 @@ Lehetséges-e, hogy egy aritmetikai kvantumrendszer spektrális tulajdonságai, 
 
 4. Kutatási célkitűzések
 
-A további kutatás számára a következő célokat határozzuk meg:
+A további kutatás számára a következő célokat határozzuk meg.
 
 Egy prímszámok szerint indexelt tenzorfaktorokra épülő, matematikailag szigorú aritmetikai Hilbert-tér megalkotása.
 Az s↔1−s funkcionális dualitást kódoló bipartit állapot definiálása.
@@ -605,7 +604,7 @@ A legfontosabb megválaszolatlan kérdés az, hogy a véges tenzorkomplexitás j
 
 Pozitív válasz esetén a kvantuminformáció-elmélet és az analitikus számelmélet között potenciálisan jelentős új kapcsolat jöhetne létre.
 
-HIVATKOZÁSOK
+Hivatkozások
 Riemann, B. (1859). Über die Anzahl der Primzahlen unter einer gegebenen Größe. Monatsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin.
 Swingle, B. (2012). Entanglement renormalization and holography. Physical Review D, 86, 065007.
 Chidambaram, S., and Sutherland, A. V. (2024). MIT 18.786 Number Theory II, Lecture Notes 13. Massachusetts Institute of Technology.
