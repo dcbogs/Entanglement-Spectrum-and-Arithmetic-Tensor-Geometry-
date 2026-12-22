@@ -2,7 +2,7 @@
 
 **Összefonódási spektrum és aritmetikai tenzorgeometria: Strukturális sejtés a Riemann-féle zéta-gyökökről**
 
-**Author / Szerző:** [A Te Teljes Neved]  
+**Author / Szerző:** wbdvgh01@gmail.com
 **Date / Dátum:** December 22, 2026
 
 ---
