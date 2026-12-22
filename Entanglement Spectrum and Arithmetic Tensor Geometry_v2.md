@@ -76,7 +76,7 @@ Egy olyan antiszimmetrikus összefonódott állapot definiálása, amely az $s$ 
 
 $$|\Psi(s)\rangle = \frac{1}{\sqrt{2}}\Big(|\psi(s)\rangle_A \otimes |\phi(1-s)\rangle_B - |\phi(1-s)\rangle_A \otimes |\psi(s)\rangle_B\Big)$$
 
-#### Kiollás a kritikus középpontban
+#### Kioltás a kritikus középpontban
 A Re(s) = 1/2 szimmetriatengelyen (ahol $1-s = \bar{s}$) egy olyan $\hat{Z}$ hermitikus operátort keresünk, amelynek $\mathcal{A}(s) = \langle\Psi(s)|\hat{Z}|\Psi(s)\rangle$ várható értéke a középpontban fellépő destruktív interferencia miatt kizárólag a $\zeta(s)$ függvény nem triviális nullhelyein tűnik el.
 
 #### Prím-tenzorhálózat (MPS)
